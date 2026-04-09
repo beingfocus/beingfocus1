@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BEING FOCUS | RECLAIM THE MIND</title>
+    <style>
+        :root {
+            --bg: #050505;
+            --accent: #D32F2F;
+            --text: #FFFFFF;
+            --border: #222;
+        }
+
+        * { box-sizing: border-box; cursor: crosshair; }
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Courier New', Courier, monospace; /* Terminal vibe */
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        /* DIGITAL NOISE OVERLAY */
+        .noise {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://grainy-gradients.vercel.app/noise.svg');
+            opacity: 0.05; pointer-events: none; z-index: 10;
+        }
+
+        /* MINIMALIST GRID */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 100vh;
+            border: 1px solid var(--border);
+        }
+
+        .pane { border: 1px solid var(--border); padding: 4vw; position: relative; }
+
+        /* HERO PANE */
+        .hero-pane { grid-column: 1 / span 2; display: flex; flex-direction: column; justify-content: center; }
+        
+        h1 { font-size: 12vw; margin: 0; letter-spacing: -0.05em; text-transform: uppercase; line-height: 0.8; }
+        .red { color: var(--accent); }
+
+        /* STATS PANE */
+        .stat-val { font-size: 5rem; font-weight: bold; color: var(--accent); display: block; }
+        .stat-label { text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px; color: #666; }
+
+        /* INTERACTIVE BUTTON */
+        .cta-box {
+            grid-column: 1 / span 2;
+            text-align: center;
+            padding: 100px;
+            background: linear-gradient(to bottom, transparent, #110000);
+        }
+
+        .terminal-btn {
+            border: 1px solid var(--accent);
+            background: transparent;
+            color: var(--accent);
+            padding: 20px 60px;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .terminal-btn:hover { background: var(--accent); color: white; box-shadow: 0 0 30px var(--accent); }
+
+        /* THE PHASES */
+        .phase-list { list-style: none; padding: 0; }
+        .phase-item { border-bottom: 1px solid #111; padding: 20px 0; display: flex; justify-content: space-between; }
+        .phase-status { color: var(--accent); font-size: 0.7rem; }
+
+        @media (max-width: 768px) { .grid-container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="noise"></div>
+
+    <div class="grid-container">
+        <div class="pane hero-pane">
+            <span style="letter-spacing: 10px; font-size: 0.8rem;">INITIATING RECOVERY...</span>
+            <h1>BEING<br><span class="red">FOCUS</span></h1>
+        </div>
+
+        <div class="pane">
+            <span class="stat-label">System Failure: Human Attention</span>
+            <span class="stat-val">08 SEC</span>
+            <p>The current baseline for human concentration. You are being out-paced by your own tools.</p>
+        </div>
+
+        <div class="pane">
+            <span class="stat-label">Digital Intrusion Rate</span>
+            <span class="stat-val">150+</span>
+            <p>Average daily smartphone checks. A surgical extraction of your presence from the physical world.</p>
+        </div>
+
+        <div class="pane">
+            <span class="stat-label">Strategic Roadmap</span>
+            <ul class="phase-list">
+                <li class="phase-item"><span>01 DIGITAL FOUNDATION</span> <span class="phase-status">ACTIVE</span></li>
+                <li class="phase-item"><span>02 COMMUNITY CONNECTION</span> <span class="phase-status">PENDING</span></li>
+                <li class="phase-item"><span>03 PHYSICAL FOCUS CAFÉS</span> <span class="phase-status">VISION</span></li>
+            </ul>
+        </div>
+
+        <div class="pane">
+            <span class="stat-label">The Vision</span>
+            <p>We are not building an app. We are building a sanctuary for the 1% who refuse to be distracted. From deep-tracking algorithms to physical mindful spaces.</p>
+        </div>
+
+        <div class="cta-box">
+            <a href="#" class="terminal-btn">Get Early Access</a>
+        </div>
+    </div>
+</body>
+</html>
